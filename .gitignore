@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# YOLO weights
+*.pt
+
+# Virtual env
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Cache
+*.log
